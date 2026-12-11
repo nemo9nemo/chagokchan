@@ -1,0 +1,45 @@
+{
+  "work_item": "W12-C2b4",
+  "parent_work_item": "W12-C2b",
+  "observed_client_date": "2026-12-11",
+  "requirements": ["REQ-001"],
+  "policies": ["POL-ACCOUNT-001", "POL-AUDIENCE-001"],
+  "related_acceptance_cases": ["TC-AUTH-001", "TC-AUTH-004"],
+  "environment": {
+    "site_url": "https://chagokchan-staging.vercel.app",
+    "deployment_source": "0143902993861df83e1d0ef5def78db3f2f1d4e1",
+    "deployment_id": "dpl_AcXo4dJtMAMN9fYsxnzbSsByZnnr",
+    "supabase_project_ref": "dsjrqipbakluvdvgxide",
+    "browser": "ChatGPT in-app browser",
+    "new_deployment": false
+  },
+  "recovery": {
+    "browser_connection_error": "ERR_NAME_NOT_RESOLVED",
+    "project_status_before": "INACTIVE",
+    "project_status_after": "ACTIVE_HEALTHY",
+    "dns_resolved_after_resume": true,
+    "provider_authorize_status": 302,
+    "google_redirect_host": "accounts.google.com",
+    "google_callback_host_matched_staging_supabase": true
+  },
+  "browser_acceptance": {
+    "initial_attempt": "bad_oauth_state_expired",
+    "retry_from_staging_google_button": true,
+    "selected_designated_account": true,
+    "google_consent_information": ["name_and_profile_photo", "email_address"],
+    "final_origin_matches_staging": true,
+    "final_path": "/signup",
+    "final_oauth_or_app_error": false,
+    "adult_confirmation_visible": true,
+    "adult_confirmation_checked": false,
+    "signup_submitted": false,
+    "passed_real_provider_return_cases": 1
+  },
+  "not_run": [
+    "signup_submission_and_active_app_account",
+    "active_session_refresh_and_logout",
+    "multiple_accounts_tabs_and_physical_devices",
+    "invite_return_reauthentication_and_deletion",
+    "production_acceptance"
+  ]
+}
