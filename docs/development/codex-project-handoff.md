@@ -1,6 +1,8 @@
 # 차곡찬 프로젝트 개발 인계
 
-2026-12-11 W14-B1: 사용자 승인으로 기존 보호된 Vercel 스테이징을 네모동 전용 `nemodongstudio-5120` 팀으로 이전했다. 기존 프로젝트 ID·주소·Ready 배포·All Deployments 접근 보호를 유지했고, 현재 팀 Hobby와 익명 302, 환경 변수 이름 9개를 재조회했다. 이후 스테이징 접근은 네모동 Vercel 계정을 사용한다. 실제 Google 로그인 및 제품 수락은 W12-C2b에 남아 있으며 새 소스 업로드·배포는 보류 상태다. [근거](../quality/reports/w14-b1-staging-vercel-transfer-2026-12-11.json)
+2026-12-11 W12-C2b4: 무료 스테이징 Supabase의 일시 중지를 재개했다. 실제 브라우저의 첫 Google 로그인 요청은 만료됐고 새 요청은 네모동 계정의 Google 인증을 거쳐 보호된 기존 배포 0143902의 `/signup`에 도달했다. 서버가 확인한 가입 필요 상태에서 만 19세 이상 확인 화면을 표시했다. 가입 제출과 활성 세션·기기·제품 수락은 W12-C2b에 남아 있다. [근거](../quality/reports/w12-c2b4-staging-google-return-2026-12-11.json)
+
+2026-12-11 W14-B1: 사용자 승인으로 기존 보호된 Vercel 스테이징을 네모동 전용 `nemodongstudio-5120` 팀으로 이전했다. 기존 프로젝트 ID·주소·Ready 배포·All Deployments 접근 보호를 유지했고, 현재 팀 Hobby와 익명 302, 환경 변수 이름 9개를 재조회했다. 이후 스테이징 접근은 네모동 Vercel 계정을 사용한다. 새 소스 업로드·배포는 보류 상태다. [근거](../quality/reports/w14-b1-staging-vercel-transfer-2026-12-11.json)
 
 2026-11-24 W12-C2b3: 사용자 승인으로 Google Cloud의 `Chagokchan Staging Web`을 발급해 스테이징 Supabase Google 제공자에 저장했고, 제공자 활성화와 HTTPS 기본 주소·두 콜백의 재조회를 확인했다. 기존 스테이징 0143902의 ‘Google로 계속하기’가 지정 스테이징 Supabase 콜백을 사용하는 Google 로그인 화면에 도달했다. 실제 Google 계정 로그인·앱 복귀 및 제품 수락을 W12-C2b에서 이어서 검증한다. [근거](../quality/reports/w12-c2b3-staging-google-oauth-2026-11-24.json)
 

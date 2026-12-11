@@ -1,8 +1,8 @@
 {
   "version": "0.2.0",
-  "updated_on": "2026-11-18",
-  "current_stage": "S07_protected_https_staging_deployed_google_and_operations_acceptance_pending",
-  "next_stage": "protected_https_staging_ops_ledger_worker_rate_protection_real_google_and_final_public_policy_pending",
+  "updated_on": "2026-12-11",
+  "current_stage": "S07_protected_https_staging_google_return_verified_product_and_operations_acceptance_pending",
+  "next_stage": "protected_https_staging_signup_session_acceptance_ops_ledger_worker_rate_protection_and_final_public_policy_pending",
   "implementation_started": true,
   "git_repository_connected": true,
   "cloud_project_created": true,
@@ -40,7 +40,7 @@
     {
       "id": "S07",
       "name": "실제 로그인·통합 검증",
-      "status": "google_bff_ui_local_auth_refresh_logout_verified_real_google_and_browser_acceptance_pending"
+      "status": "local_auth_and_real_google_staging_return_verified_signup_session_and_product_acceptance_pending"
     },
     {
       "id": "S08",
@@ -1253,10 +1253,19 @@
     {
       "id": "ART-052",
       "title": "지정 공개 계정 Google Cloud 프로젝트 생성/접근 확인",
-      "status": "project_created_verified_oauth_and_release_acceptance_pending",
+      "status": "project_creation_and_access_verified",
       "paths": [
         "docs/quality/reports/w12-c2b1-google-project-registration-2026-11-18.json",
         "docs/changes/2026-11-18-google-project-registration.md"
+      ]
+    },
+    {
+      "id": "ART-053",
+      "title": "스테이징 Supabase 재개와 실제 Google 가입 화면 복귀",
+      "status": "staging_restored_real_google_return_to_signup_verified_product_acceptance_pending",
+      "paths": [
+        "docs/quality/reports/w12-c2b4-staging-google-return-2026-12-11.json",
+        "docs/changes/2026-12-11-staging-google-return.md"
       ]
     }
   ],
@@ -1431,14 +1440,15 @@
     "staging_database": "dsjrqipbakluvdvgxide_active_57_history_records_58_source_migrations_profile_bundle_applied_erasure_gate_false",
     "public_operator_name": "네모동",
     "new_staging_source_deployment": "deferred_by_user_2026-11-17",
-    "google_configuration": "staging_google_provider_connected_2026-11-24_google_sign_in_screen_verified_auth_acceptance_pending",
+    "google_configuration": "staging_google_provider_connected_real_google_return_to_signup_verified_2026-12-11",
     "google_cloud_project": {
       "id": "chagokchan",
       "number": "194930525268",
       "account": "nemodong.studio@gmail.com",
       "registration_report": "docs/quality/reports/w12-c2b1-google-project-registration-2026-11-18.json",
       "oauth_consent_report": "docs/quality/reports/w12-c2b2-google-oauth-consent-2026-11-23.json",
-      "staging_oauth_report": "docs/quality/reports/w12-c2b3-staging-google-oauth-2026-11-24.json"
+      "staging_oauth_report": "docs/quality/reports/w12-c2b3-staging-google-oauth-2026-11-24.json",
+      "staging_google_return_report": "docs/quality/reports/w12-c2b4-staging-google-return-2026-12-11.json"
     }
   }
 }

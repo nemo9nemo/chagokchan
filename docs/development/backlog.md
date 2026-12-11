@@ -193,7 +193,7 @@ W14는 서비스 개설을 준비할 때 진행하며 W16 Git/CI는 완료했다
 | W14-C2b | 복원 사본의 전체 세션·인증 흐름 무효화 | DONE | **로컬 복원 안전성 보완 완료.** 백업 뒤 실제 로그아웃한 비탈퇴 사용자의 과거 세션 복원을 재현하고 전원 세션/토큰/인증 흐름·앱 grant 무효화·guard 거절·삭제 원장 재적용·원본/역할 보존/정리 9건·check/unit 271 통과. 호스팅 복원은 별도. [근거](../quality/reports/w14-c2b-restore-session-check-2026-11-17.json) |
 | W14-D1 | 승인된 운영 DB 적용·권한 카탈로그·권한 원복 | BLOCKED | 운영 SQL 27/56·29개 남음. 사용자 승인 완료, 공급자 확인 창 만료로 중단. 읽기 전용 RLS 18/18·직접 DML/익명 definer/내부 역할 전환 0. 실제 Google/운영 수락과 별도. [재개 근거](../quality/reports/w14-d1-production-resume-check-2026-11-17.json) |
 
-현재 다음 작업은 W14-C2 호스팅 원장/정기 실행·목표/취소 파기 복원, W15 분산 제한·직접 Auth 남용 방어, 지정 Google 계정의 로그인/제공자 수락이다. 공개 연락처는 확정됐다. 로컬 SQL 58개, 스테이징은 57개 이력에 58개 소스가 대응한다. 운영 DB 기존 승인 목록은 27/56개로 공급자 확인 만료가 남아 있다. 새 소스 외부 업로드·배포는 사용자 요청으로 보류이며, 기존 보호된 staging 배포와 이번 로컬/DB 완료를 구분한다.
+현재 다음 작업은 W14-C2 호스팅 원장/정기 실행·목표/취소 파기 복원, W15 분산 제한·직접 Auth 남용 방어, 실제 Google 로그인 이후 가입·세션·다중 계정 수락이다. 공개 연락처는 확정됐다. 로컬 SQL 58개, 스테이징은 57개 이력에 58개 소스가 대응한다. 운영 DB 기존 승인 목록은 27/56개로 공급자 확인 만료가 남아 있다. 새 소스 외부 업로드·배포는 사용자 요청으로 보류 상태다.
 
 ## W12 2차 출시 준비
 
@@ -201,12 +201,13 @@ W14는 서비스 개설을 준비할 때 진행하며 W16 Git/CI는 완료했다
 | --- | --- | --- | --- |
 | W12-A | 배포 요청별 서버 세션·쿠키·CSRF 문맥 | DONE | 암호화 Host 쿠키·관리 키 거절·요청별 Auth/get_me·32개 제품 route 공통 어댑터 전환. 새 단위 16개 포함 unit 148/148·로컬 Auth 5/5·고유 API 261/261·build:check 통과. [증거](../quality/reports/w12-a-session-check-2026-10-19.json) |
 | W12-B | 가입 bootstrap·현재 인증 계정 문맥 | DONE | 새 SQL 2개·명시적 확인·정책 버전·원자적 계정/프로필·삭제 표시·최초 값 보존 RPC/API 완료. unit 159·DB 350·로컬 가입 10·A/B/C HTTP 24·세션 회귀 5·빌드 통과. 실제 Google/OTP·가입 UI·운영 정리 경합은 미완료. [증거](../quality/reports/w12-b-registration-check-2026-10-19.json) |
-| W12-C | 실제 Google·갱신·로그아웃·초대 복귀 | IN_PROGRESS | C1·C2a의 서버/로컬 Auth 검증 완료. 초기 베타 OTP는 사용자 결정으로 유예. 실제 Google·HTTPS·다중 탭/사용자 수락·공유 제한/봇 방어는 남아 있다. |
+| W12-C | 실제 Google·갱신·로그아웃·초대 복귀 | IN_PROGRESS | 서버/로컬 Auth 검증 및 스테이징 HTTPS 단일 계정 실제 Google 복귀 확인. OTP는 사용자 결정으로 유예. 가입·활성 세션·다중 탭/사용자 수락·공유 제한/봇 방어는 후속. |
 | W12-C2a | Google 웹 BFF·성인 가입·갱신·로그아웃 UI 기반 | DONE | 단위 231·check/build·격리 HTTP 13·실제 로컬 Auth/DB 8·로그아웃 회귀 6·비로그인 화면 2개 폭 확인. 기존 데이터 보존. Google 교환은 대체했으며 실제 Google 0. [증거](../quality/reports/w12-c2-google-web-auth-check-2026-11-09.json) |
-| W12-C2b | 실제 Google 제공자·HTTPS 브라우저 수락 | IN_PROGRESS | 스테이징 웹 클라이언트 발급과 Supabase Google 제공자 연동 확인. 보호된 기존 배포(0143902)에서 Google 로그인 화면에 도달했다. 실제 Google 콜백·세션·제품 수락은 별도 검증 |
+| W12-C2b | 실제 Google 제공자·HTTPS 브라우저 수락 | IN_PROGRESS | 보호된 기존 배포(0143902)에서 지정 계정의 실제 Google 콜백과 가입 확인 화면 복귀를 검증했다. 가입 제출·활성 세션 갱신/로그아웃·다중 계정/기기·초대 복귀는 후속. |
 | W12-C2b1 | 지정 계정 Google Cloud 프로젝트 등록 | DONE | **프로젝트 생성/접근 확인 범위 완료 2026-11-18.** Chagokchan / chagokchan / 194930525268. 생성 완료 알림·계정·대시보드 확인. OAuth/실제 로그인은 별도. [근거](../quality/reports/w12-c2b1-google-project-registration-2026-11-18.json) |
 | W12-C2b2 | Google OAuth 동의 화면 등록 | DONE | **동의 화면 등록 범위 완료 2026-11-23.** 사용자 동의 후 ‘OAuth 구성 생성됨’, 앱 이름 차곡찬·지원 주소 nemodong.studio@gmail.com, 대상 외부·게시 상태 테스트 중을 확인했다. [근거](../quality/reports/w12-c2b2-google-oauth-consent-2026-11-23.json) |
 | W12-C2b3 | 스테이징 Google 웹 클라이언트·제공자 연결 | DONE | **연동 설정 범위 완료 2026-11-24.** 웹 클라이언트 발급, 스테이징 제공자 활성화, 기본 주소와 로그인·재인증 복귀 경로 저장, Google 로그인 화면과 Supabase 콜백 일치 확인. [근거](../quality/reports/w12-c2b3-staging-google-oauth-2026-11-24.json) |
+| W12-C2b4 | 스테이징 복구·네모동 실제 Google 콜백 | DONE | **2026-12-11.** 일시 중지된 Supabase 재개 및 정상 상태 확인. 첫 로그인 요청 만료 후 새 요청으로 Google 인증, `/signup` 복귀, 만 19세 이상 확인 화면과 미선택 상태를 확인했다. [근거](../quality/reports/w12-c2b4-staging-google-return-2026-12-11.json) |
 | W12-C1 | 활성 Auth 세션 현재/전체 로그아웃 API | DONE | unit 199(신규 11)·새 로컬 Auth 사용자 2명/발급 세션 4개의 통합 6·production HTTP 10·build 통과. current/all 범위·다른 사용자 보존·폐기 JWT 재사용 거절·기존 데이터/사용자/세션 보존 확인. 갱신/만료 경합·로그아웃 UI·실제 제공자/HTTPS 브라우저 수락은 미완료다. [증거](../quality/reports/w12-c1-logout-check-2026-10-26.json) |
 | W12-D | 재인증·계정 탈퇴 동선 | IN_PROGRESS | D1·D2a의 서버 증명/발급·재인증/탈퇴 BFF 로컬 검증 완료. 확인/접수 화면 구현. D2 브라우저·실제 제공자 수락과 W14 독립 원장/운영 파기는 후속 |
 | W12-D1 | 서명한 재인증 증명의 최소 권한 grant 발급 | DONE | 새 SQL 2개(로컬 총 55)·서명 단위 4 포함 전체 235·DB 419(새 경계 13)·실제 로컬 Auth 기반 12 통과. 기존 데이터/키 설정 보존. 실제 Google 0. [증거](../quality/reports/w12-d1-reauth-proof-check-2026-11-09.json) |
