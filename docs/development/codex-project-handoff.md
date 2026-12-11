@@ -1,5 +1,7 @@
 # 차곡찬 프로젝트 개발 인계
 
+2026-12-11 W14-B1: 사용자 승인으로 기존 보호된 Vercel 스테이징을 네모동 전용 `nemodongstudio-5120` 팀으로 이전했다. 기존 프로젝트 ID·주소·Ready 배포·All Deployments 접근 보호를 유지했고, 현재 팀 Hobby와 익명 302, 환경 변수 이름 9개를 재조회했다. 이후 스테이징 접근은 네모동 Vercel 계정을 사용한다. 실제 Google 로그인 및 제품 수락은 W12-C2b에 남아 있으며 새 소스 업로드·배포는 보류 상태다. [근거](../quality/reports/w14-b1-staging-vercel-transfer-2026-12-11.json)
+
 2026-11-24 W12-C2b3: 사용자 승인으로 Google Cloud의 `Chagokchan Staging Web`을 발급해 스테이징 Supabase Google 제공자에 저장했고, 제공자 활성화와 HTTPS 기본 주소·두 콜백의 재조회를 확인했다. 기존 스테이징 0143902의 ‘Google로 계속하기’가 지정 스테이징 Supabase 콜백을 사용하는 Google 로그인 화면에 도달했다. 실제 Google 계정 로그인·앱 복귀 및 제품 수락을 W12-C2b에서 이어서 검증한다. [근거](../quality/reports/w12-c2b3-staging-google-oauth-2026-11-24.json)
 
 2026-11-23 W12-C2b2: 새 Chagokchan 프로젝트에서 사용자 정책 동의 후 ‘OAuth 구성 생성됨’을 확인했다. 브랜딩에 차곡찬과 공개 지원 주소 nemodong.studio@gmail.com이 저장되어 있고 대상은 외부, 게시 상태는 테스트 중이다. 스테이징 웹 클라이언트 폼의 웹 주소와 Supabase 콜백을 확인했다. 기존 Vercel 스테이징에는 0143902가 배포되어 있다. W12-C2b의 남은 근거는 클라이언트 발급, 스테이징 제공자 설정, 실제 HTTPS 로그인 및 제품 수락이다. [근거](../quality/reports/w12-c2b2-google-oauth-consent-2026-11-23.json)
