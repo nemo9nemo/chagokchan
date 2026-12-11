@@ -1,0 +1,36 @@
+{
+  "work_item": "W14-B1",
+  "parent_work_item": "W14-B",
+  "observed_client_date": "2026-12-11",
+  "source_base": "56b0b77ab3df3fa518ea146e5b198cf89e97a6bd",
+  "vercel_cli_version": "66.6.0",
+  "project": {
+    "id": "prj_fpIFXdqLYrIKI5JgkpCFcVUPrZ4Z",
+    "name": "chagokchan-staging",
+    "previous_team_id": "team_q7LLsRFNid0SClIXPPtGoMnk",
+    "destination_team_id": "team_pDAylH2TkAAZAY7jVYSsjE5I",
+    "destination_team_slug": "nemodongstudio-5120",
+    "destination_plan_after_transfer": "hobby",
+    "previous_team_project_lookup": "not_found",
+    "transfer_completed_at_utc": "2026-12-11T01:47:54.010Z",
+    "associated_resource_transfers": 0,
+    "resource_transfer_errors": 0,
+    "paid_feature_options_enabled": false
+  },
+  "deployment": {
+    "existing_id": "dpl_AcXo4dJtMAMN9fYsxnzbSsByZnnr",
+    "existing_source": "0143902993861df83e1d0ef5def78db3f2f1d4e1",
+    "alias_verified_by_vercel_inspect": "https://chagokchan-staging.vercel.app",
+    "observed_state": "READY",
+    "new_source_upload_and_deployment": "deferred_by_user"
+  },
+  "access_and_configuration": {
+    "deployment_protection": "all",
+    "anonymous_request_status": 302,
+    "redirect_host": "vercel.com",
+    "known_environment_variable_names_observed": 9,
+    "environment_variable_values_read": false,
+    "supabase_admin_key_listed": false,
+    "real_google_login_after_transfer_verified": false
+  }
+}

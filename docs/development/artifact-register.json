@@ -1417,8 +1417,16 @@
       "google"
     ],
     "email_otp": "deferred_until_sender_setup",
-    "vercel_team_access": "approved_by_user_2026-11-09_verified_connector_access",
-    "vercel_plan": "Hobby_active_verified_Billing_UI_2026-11-10",
+    "vercel_team_access": "staging_owner_nemodongstudio-5120_verified_via_CLI_2026-12-11",
+    "vercel_plan": "staging_destination_Hobby_verified_via_CLI_2026-12-11",
+    "vercel_staging": {
+      "project_id": "prj_fpIFXdqLYrIKI5JgkpCFcVUPrZ4Z",
+      "owner_team": "nemodongstudio-5120",
+      "owner_team_id": "team_pDAylH2TkAAZAY7jVYSsjE5I",
+      "site_url": "https://chagokchan-staging.vercel.app",
+      "deployment_protection": "all",
+      "transfer_report": "docs/quality/reports/w14-b1-staging-vercel-transfer-2026-12-11.json"
+    },
     "production_database": "kwzncrefatofwjzrqpma_free_Seoul_27_of_56_migrations_user_approved_provider_confirmation_expired",
     "staging_database": "dsjrqipbakluvdvgxide_active_57_history_records_58_source_migrations_profile_bundle_applied_erasure_gate_false",
     "public_operator_name": "네모동",
